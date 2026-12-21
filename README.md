@@ -21,7 +21,7 @@
 </div>
 
 # ESP32-C3 Super Mini PlatformIO Project
-You can Download 3D Model File at <a href="https://www.printables.com/model/937971-7-segment-rgb-led-clock-using-neopixels">
+You can Download 3D Model File at <a [3D Model File](href="https://www.printables.com/model/937971-7-segment-rgb-led-clock-using-neopixels)">
 
 This project targets an ESP32-C3 Super Mini using PlatformIO and the Arduino framework.
 
